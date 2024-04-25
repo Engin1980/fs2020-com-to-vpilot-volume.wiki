@@ -1,5 +1,5 @@
-* [Principle](Principle.md)
-* [Download, Instalation & Startup](Instalation.md)
+* [Principle](wiki/Principle.md)
+* [Download, Instalation & Startup](wiki/Instalation.md)
 * Adjustment & Configuration
   * [Configuration file](config/ConfigFile.md)
   * [Connection interval & number of radios](config/IntervalAndRadios.md)
