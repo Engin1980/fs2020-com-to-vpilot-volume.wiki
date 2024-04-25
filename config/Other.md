@@ -16,3 +16,7 @@ To adjust logging into the file:
 * `Logging:LogFile:Level` defines the lowest logged level into the file. If invalid, `debug` value is used.
 
 To define required log levels, you may use following strings: `debug`/`info`/`warning`/`error`/`critical`.
+
+----
+
+Back to [Config-Home](ConfigFile.md) / [Wiki-Home](Home.md) / [Project-Home](https://github.com/Engin1980/fs2020-com-to-vpilot-volume).

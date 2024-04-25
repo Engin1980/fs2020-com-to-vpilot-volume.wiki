@@ -78,3 +78,7 @@ Rules:
 The example above initializes sets COM1 transmit to the active state, COM2 transmit to the inactive state, and skips COM3 transmit initialization. Also sets COM1 volume to 90&nbsp;% and frequency to 122.800 (VATSIM Unicom) and skips the other COM2/3 initializations.
 
 **Note:** Default SimEvent `COM_RADIO_SET_HZ` (or its equivalents for COM2/3) is used to adjust the COM frequency. This cannot be changed.
+
+----
+
+Back to [Config-Home](ConfigFile.md) / [Wiki-Home](Home.md) / [Project-Home](https://github.com/Engin1980/fs2020-com-to-vpilot-volume).

@@ -6,8 +6,13 @@ Note: If you change the configuration file incorrectly, the application will not
 
 In configuration file you can adjust the following items:
 
-  * [Connection interval & number of radios](ConfigIntervalAndRadios.md)
-  * [FS2020 values read-out](ConfigSimVars.md)
-  * [vPilot volume read-out & adjustments](ConfigVPilot.md)
-  * [Playing sounds](ConfigSounds.md)
-  * [Other stuff](ConfigOther.md)
+  * [Configuration file](ConfigFile.md)
+  * [Connection interval & number of radios](IntervalAndRadios.md)
+  * [FS2020 values read-out](SimVars.md)
+  * [vPilot volume read-out & adjustments](vPilot.md)
+  * [Playing sounds](Sounds.md)
+  * [Other stuff](Other.md)
+
+----
+
+Back to [Config-Home](ConfigFile.md) / [Wiki-Home](Home.md) / [Project-Home](https://github.com/Engin1980/fs2020-com-to-vpilot-volume).
