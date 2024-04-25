@@ -19,7 +19,3 @@ The multiplication factor defines, how the final value is adjusted (multiplied) 
 set to vPilot Volume Mixer. Example: Multiplicator value `0.25` causes the 100&nbsp;%
 FS2020 COM volume be transformed to 25% vPilot volume. You can adjust the multiplier
 at your wish, to "disable" the behavior set the multiplier to `1`.
-
-----
-
-Back to [Config-Home](ConfigFile.md) / [Wiki-Home](Home.md) / [Project-Home](https://github.com/Engin1980/fs2020-com-to-vpilot-volume).

@@ -23,7 +23,3 @@ separately**, what might be useful for example for listening to ATIS at low volu
 when receiving COM1 as a main channel.
 
 Therefore, the app looks for the active transmit radio preset in FS2020. Once transmit radio is changed, or the volume of the transmit radio is changed, the output volume of vPilot is synchronized.
-
-----
-
-Back to [Wiki-Home](Home.md) / [Project-Home](https://github.com/Engin1980/fs2020-com-to-vpilot-volume).
