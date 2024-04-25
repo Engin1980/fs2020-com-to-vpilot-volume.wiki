@@ -7,4 +7,4 @@
   * [vPilot volume read-out & adjustments](ConfigvPilot)
   * [Playing sounds](ConfigSounds)
   * [Other stuff](ConfigOther)
-* [Frequently Asked Questions](FAQ)
+* [Frequently Asked Questions](Frequently-Asked-Questions)
