@@ -1,4 +1,4 @@
-* [[Principle|Principle.md]]
+* [Principle](Principle)
 * [Download, Instalation & Startup](wiki/Instalation.md)
 * Adjustment & Configuration
   * [Configuration file](config/ConfigFile.md)
