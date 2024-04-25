@@ -22,7 +22,3 @@ Simply unzip the release package to your custom folder. .NET 6.0 Runtime is requ
 ## Startup
 
 Simply start `Com2vPilotVolume.exe` or `FS2020ComToVPilotVolume.exe` (depends on the version).
-
-----
-
-Back to [Wiki-Home](Home.md) / [Project-Home](https://github.com/Engin1980/fs2020-com-to-vpilot-volume).

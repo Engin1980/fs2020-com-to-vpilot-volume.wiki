@@ -24,7 +24,3 @@ Every sound can be adjusted in the relevant section of the configuration file:
 For every file holds:
 * if the file is empty (value is set to the `null`), the sound will be skipped and not used
 * you can adjust the volume of the sound using the `...Volume` key of the respective sound file. The supported values are 0..1.
-
-----
-
-Back to [Config-Home](ConfigFile.md) / [Wiki-Home](Home.md) / [Project-Home](https://github.com/Engin1980/fs2020-com-to-vpilot-volume).
