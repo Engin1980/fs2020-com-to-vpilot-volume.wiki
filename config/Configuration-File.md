@@ -6,8 +6,8 @@ Note: If you change the configuration file incorrectly, the application will not
 
 In configuration file you can adjust the following items:
 
-  * [Configuration file](ConfigFile)
-  * [Connection interval & number of radios](IntervalAndRadios)
+  * [Configuration file](Configuration-File)
+  * [Connection interval & number of radios](Interval-And-Radios)
   * [FS2020 values read-out](SimVars)
   * [vPilot volume read-out & adjustments](vPilot)
   * [Playing sounds](Sounds)
