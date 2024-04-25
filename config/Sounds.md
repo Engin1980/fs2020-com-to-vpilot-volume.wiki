@@ -1,5 +1,3 @@
-# Sounds
-
 The app is able to play sounds at the specific occasions:
 * when the volume of the active COM radio is maxed,
 * when the active COM radio is muted,

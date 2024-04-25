@@ -1,5 +1,3 @@
-# Adjusting FS2020 connection and read-out
-
 The app connects to FS2020 via the SimConnect library and reads out values for COM volume and
 transmit flag. If not changed, default SimVars to read out COM volume and transmit flag are used (see below).
 

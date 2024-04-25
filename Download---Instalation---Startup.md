@@ -1,5 +1,3 @@
-# Download and Instalation
-
 ## Prerequsities
 
 The application is targeted at Windows 10 OS or newer. Also, to execute the application, you need .NET Desktop Runtime 6.0. This runtime is included in windows instalation by default. However, if needed, it can be downloaded from __.NET Desktop Runtime__ section from [this page](.NET Desktop Runtime 6.0.29).

@@ -1,4 +1,4 @@
-# Principle in more detail
+This page explains App principles in more detailed way.
 
 ## FS2020 Connection
 
