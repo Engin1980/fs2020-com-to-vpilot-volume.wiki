@@ -1,7 +1,7 @@
 * [Principle](Principle)
-* [Download, Instalation & Startup](wiki/Instalation)
+* [Download, Instalation & Startup](Instalation)
 * Adjustment & Configuration
-  * [Configuration file](config/ConfigFile)
+  * [Configuration file](ConfigFile)
   * [Connection interval & number of radios](config/IntervalAndRadios)
   * [FS2020 values read-out](config/SimVars)
   * [vPilot volume read-out & adjustments](config/vPilot)
