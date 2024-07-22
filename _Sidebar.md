@@ -4,6 +4,7 @@
   * [Configuration file](Configuration-File)
   * [Connection interval & number of radios](Interval-and-Radios)
   * [FS2020 values read-out](SimVars)
+  * [Volume Transformation/Mapping](Volume-Mapping)
   * [vPilot volume read-out & adjustments](vPilot)
   * [Playing sounds](Sounds)
   * [Other stuff](Other-Configurations)

@@ -1,5 +1,7 @@
 Welcome to the fs2020-com-to-vpilot-volume wiki!
 
+![FS2020-com-to-vpilot-volume](App.jpg)
+
 ## What?
 
 A simple tool synchronizing in-plane COM radio volume with vPilot output volume.
@@ -24,6 +26,7 @@ For source codes, releases to download and other info continue to the [Project P
   * [Configuration file](Configuration-File)
   * [Connection interval & number of radios](Interval-and-Radios)
   * [FS2020 values read-out](SimVars)
+  * [Volume Transformation/Mapping](Volume-Mapping)  
   * [vPilot volume read-out & adjustments](vPilot)
   * [Playing sounds](Sounds)
   * [Other stuff](Other-Configurations)
