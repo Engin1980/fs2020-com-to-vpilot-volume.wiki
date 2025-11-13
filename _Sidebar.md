@@ -6,6 +6,7 @@
   * [FS2020 values read-out](SimVars)
   * [Volume Transformation/Mapping](Volume-Mapping)
   * [vPilot volume read-out & adjustments](vPilot)
+  * [Keyboard Mappings](Keyboard-Mappings)
   * [Playing sounds](Sounds)
   * [Other stuff](Other-Configurations)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
