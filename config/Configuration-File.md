@@ -8,5 +8,6 @@ In configuration file you can adjust the following items:
   * [Connection interval & number of radios](Interval-And-Radios)
   * [FS2020 values read-out](SimVars)
   * [vPilot volume read-out & adjustments](vPilot)
+  * [Keyboard Mappings](Keyboard-Mappings)
   * [Playing sounds](Sounds)
   * [Other stuff](Other)
